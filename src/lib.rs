@@ -94,4 +94,53 @@ mod tests {
         // Assert
         assert!(matches!(result, Err(ComponentError::NotFound(_))));
     }
+
+    #[test]
+    fn test_deactivate_entry_aaa() {
+        // Arrange
+        let mut mgr = ComponentManager::new();
+        let mut e = ComponentEntry::new("entry-3", "Deactivated").unwrap();
+        e.activate();
+        e.deactivate();
+        mgr.add(e).unwrap();
+        // Act / Assert
+        assert!(mgr.active_entries().is_empty());
+    }
+
+    #[test]
+    fn test_add_meta_aaa() {
+        // Arrange
+        let mut e = ComponentEntry::new("entry-4", "Meta Entry").unwrap();
+        // Act
+        e.add_meta("key", "value");
+        // Assert
+        assert_eq!(e.metadata.len(), 1);
+        assert_eq!(e.metadata[0], ("key".to_string(), "value".to_string()));
+    }
+
+    #[test]
+    fn test_count_entries_aaa() {
+        // Arrange
+        let mut mgr = ComponentManager::new();
+        mgr.add(ComponentEntry::new("a", "A").unwrap()).unwrap();
+        mgr.add(ComponentEntry::new("b", "B").unwrap()).unwrap();
+        // Act / Assert
+        assert_eq!(mgr.count(), 2);
+    }
+
+    #[test]
+    fn test_entry_state_values_aaa() {
+        // Arrange / Assert
+        assert_eq!(EntryState::Active, EntryState::Active);
+        assert_eq!(EntryState::Inactive, EntryState::Inactive);
+        assert_eq!(EntryState::Pending, EntryState::Pending);
+    }
+
+    #[test]
+    fn test_new_entry_default_state_aaa() {
+        // Arrange / Act
+        let e = ComponentEntry::new("entry-5", "New").unwrap();
+        // Assert
+        assert_eq!(e.state, EntryState::Pending);
+    }
 }
