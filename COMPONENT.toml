@@ -3,3 +3,9 @@ name = "SigmaOS-kde-connect"
 version = "0.1.0"
 category = "tools"
 description = "KDE Connect device pairing for SigmaOS"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-launch"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-launch. Repo archived (reversible via unarchive)."
