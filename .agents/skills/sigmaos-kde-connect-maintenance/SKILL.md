@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kde-connect-maintenance
-description: Maintain SigmaOS-kde-connect (system): KDE Connect device pairing for SigmaOS
+description: "Maintain SigmaOS-kde-connect (system): KDE Connect device pairing for SigmaOS"
 ---
 
 # SigmaOS-kde-connect Maintenance & Parity Skill
