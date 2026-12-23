@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-kde-connect"
 version = "0.1.0"
-category = "tools"
+category = "Applications"
 description = "KDE Connect device pairing for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
