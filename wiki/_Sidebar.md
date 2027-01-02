@@ -1,6 +1,7 @@
 ## SigmaOS-kde-connect
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kde-connect — Development Plan
 - [kde-connect_Wiki](kde-connect_Wiki.md) — SigmaOS-kde-connect Component Wiki
 
 ## Fleet
